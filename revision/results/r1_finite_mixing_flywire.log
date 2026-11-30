@@ -1,0 +1,12 @@
+flywire: 139336 nodes, 15023799 edges, loaded in 8 s
+threshold 1: giant component 134486 nodes (power iterations 5000, delta 4.2e-09)
+  EB n=  683 stays  11.97  relax   4.27  ratio  2.80  t1/4 worst 7  mean 3  stays/t1/4(worst) 1.71  henrici 0.96
+  CX n= 3123 stays  15.52  relax   9.42  ratio  1.65  t1/4 worst 18  mean 4  stays/t1/4(worst) 0.86  henrici 0.95
+  MB n= 5604 stays   3.50  relax   8.71  ratio  0.40  t1/4 worst 14  mean 5  stays/t1/4(worst) 0.25  henrici 0.87
+  AL n= 1112 stays   2.38  relax  17.33  ratio  0.14  t1/4 worst 15  mean 12  stays/t1/4(worst) 0.16  henrici 0.98
+threshold 5: giant component 123875 nodes (power iterations 449, delta 9.5e-13)
+  EB n=  674 stays  14.58  relax   5.85  ratio  2.49  t1/4 worst 9  mean 4  stays/t1/4(worst) 1.62  henrici 0.96
+  CX n= 3046 stays  19.03  relax   7.81  ratio  2.44  t1/4 worst 22  mean 4  stays/t1/4(worst) 0.87  henrici 0.97
+  MB n= 5550 stays   2.27  relax   3.54  ratio  0.64  t1/4 worst 10  mean 3  stays/t1/4(worst) 0.23  henrici 0.99
+  AL n= 1111 stays   2.61  relax  22.35  ratio  0.12  t1/4 worst 20  mean 15  stays/t1/4(worst) 0.13  henrici 0.98
+done in 325 s

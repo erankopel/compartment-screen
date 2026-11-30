@@ -1,0 +1,49 @@
+{
+ "note": "EXPLORATORY verification, independent implementation; not the registered analysis",
+ "graph_nodes": 146769,
+ "giant_component": 144122,
+ "leading_eigenvalue_of_P": 1.0000000000000073,
+ "sets": {
+  "EB": {
+   "neurons_in_component": 589,
+   "lost_per_step": 0.13330408613796332,
+   "lambda1": 0.8954966855516522,
+   "lambda2_modulus": 0.7648756425440613,
+   "t_stay": 9.56907448609454,
+   "t_relax": 6.855684696221656,
+   "ratio": 1.395786841155093,
+   "conditioned_size": 585,
+   "dobrushin_4": 0.7531721970471343,
+   "dobrushin_8": 0.413274589885573,
+   "dobrushin_16": 0.12152495101678874
+  },
+  "CX": {
+   "neurons_in_component": 3065,
+   "lost_per_step": 0.16597507204231216,
+   "lambda1": 0.9245532830806328,
+   "lambda2_modulus": 0.8697563464612394,
+   "t_stay": 13.254387213014692,
+   "t_relax": 16.87235345841251,
+   "ratio": 0.7855683705112336
+  },
+  "MB": {
+   "neurons_in_component": 4898,
+   "lost_per_step": 0.31108781371702127,
+   "lambda1": 0.8276420869237959,
+   "lambda2_modulus": 0.777049246040834,
+   "t_stay": 5.801880413566351,
+   "t_relax": 16.35887751072149,
+   "ratio": 0.3546625011259996
+  },
+  "AL": {
+   "neurons_in_component": 1128,
+   "lost_per_step": 0.42252427590644265,
+   "lambda1": 0.6978552262640022,
+   "lambda2_modulus": 0.6577304185592955,
+   "t_stay": 3.309671677041022,
+   "t_relax": 17.39211391116878,
+   "ratio": 0.19029726311277398
+  }
+ },
+ "seconds": 86.10245251655579
+}

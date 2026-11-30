@@ -1,0 +1,12 @@
+male: 166700 nodes, 25582938 edges, loaded in 1 s
+threshold 1: giant component 165314 nodes (power iterations 440, delta 9.6e-13)
+  EB n=  691 stays   9.29  relax   4.84  ratio  1.92  t1/4 worst 7  mean 3  stays/t1/4(worst) 1.33  henrici 0.94
+  CX n= 3215 stays  12.56  relax   9.18  ratio  1.37  t1/4 worst 17  mean 4  stays/t1/4(worst) 0.74  henrici 0.93
+  MB n= 4501 stays   3.54  relax  16.52  ratio  0.21  t1/4 worst 23  mean 7  stays/t1/4(worst) 0.15  henrici 0.75
+  AL n= 1106 stays   2.78  relax  13.62  ratio  0.20  t1/4 worst 18  mean 4  stays/t1/4(worst) 0.15  henrici 0.97
+threshold 5: giant component 157821 nodes (power iterations 5000, delta 2.4e-11)
+  EB n=  691 stays  10.20  relax   6.01  ratio  1.70  t1/4 worst 9  mean 4  stays/t1/4(worst) 1.13  henrici 0.94
+  CX n= 3206 stays  14.01  relax   7.71  ratio  1.82  t1/4 worst 20  mean 5  stays/t1/4(worst) 0.70  henrici 0.96
+  MB n= 4498 stays   2.45  relax   5.57  ratio  0.44  t1/4 worst 10  mean 4  stays/t1/4(worst) 0.25  henrici 0.97
+  AL n= 1104 stays   3.18  relax  16.48  ratio  0.19  t1/4 worst 23  mean 4  stays/t1/4(worst) 0.14  henrici 0.98
+done in 238 s

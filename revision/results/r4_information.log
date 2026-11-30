@@ -1,0 +1,10 @@
+pooled     D 0.0431 s0 0.000 p 0.000  I at t=0.1s:4.03, 0.5s:2.87, 1s:2.37, 2s:1.87, 5s:1.21, 7.2s:0.95, 10s:0.71, 20s:0.28, 29s:0.12, 36s:0.07, 60s:0.01, 103s:0.00
+           time to 2 / 1.5 / 1 / 0.5 bits: 1.7 s / 3.4 s / 6.7 s / 13.7 s
+fit        D 0.0120 s0 0.324 p 0.105  I at t=0.1s:1.68, 0.5s:1.63, 1s:1.58, 2s:1.48, 5s:1.26, 7.2s:1.15, 10s:1.03, 20s:0.74, 29s:0.58, 36s:0.48, 60s:0.26, 103s:0.09
+           time to 2 / 1.5 / 1 / 0.5 bits: 0.0 s / 1.8 s / 10.7 s / 34.7 s
+fit_D_low  D 0.0049 s0 0.324 p 0.105  I at t=0.1s:1.69, 0.5s:1.67, 1s:1.64, 2s:1.60, 5s:1.48, 7.2s:1.40, 10s:1.32, 20s:1.10, 29s:0.96, 36s:0.87, 60s:0.65, 103s:0.41
+           time to 2 / 1.5 / 1 / 0.5 bits: 0.0 s / 4.3 s / 26.2 s / 84.6 s
+fit_D_high D 0.0203 s0 0.324 p 0.105  I at t=0.1s:1.67, 0.5s:1.59, 1s:1.51, 2s:1.37, 5s:1.09, 7.2s:0.95, 10s:0.82, 20s:0.51, 29s:0.35, 36s:0.26, 60s:0.09, 103s:0.02
+           time to 2 / 1.5 / 1 / 0.5 bits: 0.0 s / 1.1 s / 6.3 s / 20.5 s
+pooled     count-based holds: K=2: 28.6 s, 1 bits by count, 0.13 bits of information; K=4: 7.2 s, 2 bits by count, 0.95 bits of information; K=8: 1.8 s, 3 bits by count, 1.95 bits of information; K=16: 0.4 s, 4 bits by count, 2.95 bits of information
+fit        count-based holds: K=2: 102.9 s, 1 bits by count, 0.09 bits of information; K=4: 25.7 s, 2 bits by count, 0.63 bits of information; K=8: 6.4 s, 3 bits by count, 1.18 bits of information; K=16: 1.6 s, 4 bits by count, 1.52 bits of information

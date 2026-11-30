@@ -1,0 +1,29 @@
+flywire: 139336 nodes, 15023799 edges; transmitters: acetylcholine 86187, dopamine 5909, gaba 19176, glutamate 24881, octopamine 218, serotonin 2283, unknown 682
+  EB set by transmitter: acetylcholine 355, dopamine 7, gaba 309, glutamate 11, serotonin 1
+A2 threshold 1: excitatory-only giant component 82553 nodes
+  EB n=  354 escape 0.161 stays   6.39 relax   2.65 ratio  2.42 dobrushin8 0.09
+  CX n= 1933 escape 0.126 stays   7.30 relax   6.46 ratio  1.13 dobrushin8 0.50
+  MB n=   56 escape 0.959 stays   1.06 relax  10.28 ratio  0.10 dobrushin8 0.76
+  AL n=  554 escape 0.737 stays   1.97 relax   4.73 ratio  0.42 dobrushin8 0.37
+A3 threshold 1 S1 EB n=  683 rho 0.678 (leading -0.678+0.000i) persist 3.11 relax 12.0 ratio 0.26
+A3 threshold 1 S1 CX n= 3123 rho 0.678 (leading -0.678+0.000i) persist 3.11 relax 12.21 ratio 0.25
+A3 threshold 1 S1 MB n= 5604 rho 0.054 (leading -0.054+0.000i) persist 1.06 relax 8.02 ratio 0.13
+A3 threshold 1 S1 AL n= 1112 rho 0.231 (leading -0.231+0.000i) persist 1.3 relax 39.16 ratio 0.03
+A3 threshold 1 S2 EB n=  683 rho 0.681 (leading -0.681+0.000i) persist 3.14 relax 12.6 ratio 0.25
+A3 threshold 1 S2 CX n= 3123 rho 0.720 (leading +0.720+0.000i) persist 3.57 relax 18.42 ratio 0.19
+A3 threshold 1 S2 MB n= 5604 rho 0.071 (leading +0.071+0.000i) persist 1.08 relax 2.92 ratio 0.37
+A3 threshold 1 S2 AL n= 1112 rho 0.262 (leading +0.262+0.000i) persist 1.35 relax 7.76 ratio 0.17
+A2 threshold 5: excitatory-only giant component 69280 nodes
+  EB n=  277 escape 0.115 stays   8.15 relax   2.84 ratio  2.87 dobrushin8 0.07
+  CX n= 1631 escape 0.090 stays   9.23 relax  11.43 ratio  0.81 dobrushin8 0.83
+  MB n=   56 escape 0.961 stays   1.05 relax  18.30 ratio  0.06 dobrushin8 0.51
+  AL n=  533 escape 0.720 stays   2.16 relax   5.30 ratio  0.41 dobrushin8 0.40
+A3 threshold 5 S1 EB n=  674 rho 0.751 (leading -0.751+0.000i) persist 4.01 relax 13.53 ratio 0.3
+A3 threshold 5 S1 CX n= 3046 rho 0.751 (leading -0.751+0.000i) persist 4.01 relax 13.66 ratio 0.29
+A3 threshold 5 S1 MB n= 5550 rho 0.074 (leading -0.074+0.000i) persist 1.08 relax 19.89 ratio 0.05
+A3 threshold 5 S1 AL n= 1111 rho 0.252 (leading -0.252+0.000i) persist 1.34 relax 32.73 ratio 0.04
+A3 threshold 5 S2 EB n=  674 rho 0.751 (leading -0.751+0.000i) persist 4.02 relax 14.38 ratio 0.28
+A3 threshold 5 S2 CX n= 3046 rho 0.751 (leading -0.751+0.000i) persist 4.02 relax 14.12 ratio 0.28
+A3 threshold 5 S2 MB n= 5550 rho 0.095 (leading +0.095+0.000i) persist 1.1 relax 4.23 ratio 0.26
+A3 threshold 5 S2 AL n= 1111 rho 0.276 (leading +0.276+0.000i) persist 1.38 relax 9.16 ratio 0.15
+done in 200 s

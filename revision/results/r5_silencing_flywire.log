@@ -1,0 +1,38 @@
+flywire: EB 683 neurons; by family and predicted transmitter: AOTU046 glutamate 4, EL gaba 17, EPG acetylcholine 47, ER acetylcholine 1, ER gaba 276, ER glutamate 1, ExR acetylcholine 4, ExR dopamine 6, ExR gaba 3, ExR glutamate 1, GLNO gaba 3, GLNO glutamate 1, LPsP acetylcholine 1, LPsP glutamate 1, MeTu2 acetylcholine 93, MeTu2 dopamine 1, MeTu2 gaba 7, PEG acetylcholine 20, PEN acetylcholine 41, PEN serotonin 1, TuBu acetylcholine 148, TuBu gaba 1, TuBu glutamate 1, TuTuB gaba 2, TuTuB glutamate 2
+threshold 1: giant component 134486
+  intact                     n= 683 lost 0.094 stays  11.97 relax   4.27 ratio  2.80 stays/t1/4 1.71 dobrushin8 0.21
+  minus ring neurons (ER) (278): n= 405 lost 0.453 stays   2.42 relax   5.34 ratio  0.45 stays/t1/4 0.22 dobrushin8 0.40
+      random 278 removed, 10 draws: ratio 0.37 to 0.67; stays/t1/4 0.18 to 0.35; dobrushin8 0.26 to 0.50
+  minus EPG (47): n= 636 lost 0.240 stays   5.06 relax   5.68 ratio  0.89 stays/t1/4 0.63 dobrushin8 0.32
+      random 47 removed, 10 draws: ratio 1.13 to 2.01; stays/t1/4 0.85 to 1.34; dobrushin8 0.16 to 0.29
+  minus PEN (42): n= 641 lost 0.161 stays   7.66 relax   4.69 ratio  1.63 stays/t1/4 1.09 dobrushin8 0.25
+      random 42 removed, 10 draws: ratio 1.34 to 1.89; stays/t1/4 0.89 to 1.17; dobrushin8 0.20 to 0.27
+  minus PEG (20): n= 663 lost 0.117 stays   9.99 relax   4.43 ratio  2.26 stays/t1/4 1.43 dobrushin8 0.22
+      random 20 removed, 10 draws: ratio 1.86 to 2.37; stays/t1/4 1.11 to 1.44; dobrushin8 0.18 to 0.24
+  minus EPG and PEN (89): n= 594 lost 0.275 stays   4.95 relax   5.56 ratio  0.89 stays/t1/4 0.62 dobrushin8 0.32
+      random 89 removed, 10 draws: ratio 0.84 to 1.73; stays/t1/4 0.59 to 0.92; dobrushin8 0.14 to 0.31
+  minus EL and ExR (31): n= 652 lost 0.300 stays   3.43 relax  20.61 ratio  0.17 stays/t1/4 0.13 dobrushin8 0.80
+      random 31 removed, 10 draws: ratio 1.43 to 2.44; stays/t1/4 0.96 to 1.66; dobrushin8 0.18 to 0.26
+  minus visual input (TuBu, MeTu2, AOTU046, TuTuB) (259): n= 424 lost 0.097 stays  11.64 relax   4.28 ratio  2.72 stays/t1/4 1.94 dobrushin8 0.20
+      random 259 removed, 10 draws: ratio 0.36 to 0.69; stays/t1/4 0.23 to 0.35; dobrushin8 0.18 to 0.39
+  minus other (LPsP, GLNO) (6): n= 677 lost 0.100 stays  11.30 relax   4.31 ratio  2.62 stays/t1/4 1.61 dobrushin8 0.21
+      random 6 removed, 10 draws: ratio 2.28 to 2.65; stays/t1/4 1.45 to 1.63; dobrushin8 0.20 to 0.23
+threshold 5: giant component 123875
+  intact                     n= 674 lost 0.074 stays  14.58 relax   5.85 ratio  2.49 stays/t1/4 1.62 dobrushin8 0.38
+  minus ring neurons (ER) (272): n= 402 lost 0.375 stays   2.92 relax   3.36 ratio  0.87 stays/t1/4 0.42 dobrushin8 0.16
+      random 272 removed, 10 draws: ratio 0.20 to 0.39; stays/t1/4 0.11 to 0.25; dobrushin8 0.37 to 0.82
+  minus EPG (47): n= 627 lost 0.230 stays   5.81 relax   7.29 ratio  0.80 stays/t1/4 0.41 dobrushin8 0.58
+      random 47 removed, 10 draws: ratio 1.12 to 1.97; stays/t1/4 0.71 to 1.11; dobrushin8 0.28 to 0.47
+  minus PEN (42): n= 632 lost 0.147 stays   8.39 relax   6.83 ratio  1.23 stays/t1/4 0.93 dobrushin8 0.46
+      random 42 removed, 10 draws: ratio 0.98 to 2.07; stays/t1/4 0.73 to 1.22; dobrushin8 0.33 to 0.51
+  minus PEG (20): n= 654 lost 0.100 stays  11.36 relax   6.25 ratio  1.82 stays/t1/4 1.26 dobrushin8 0.41
+      random 20 removed, 10 draws: ratio 1.30 to 2.37; stays/t1/4 0.88 to 1.52; dobrushin8 0.35 to 0.47
+  minus EPG and PEN (89): n= 585 lost 0.261 stays   5.78 relax   7.21 ratio  0.80 stays/t1/4 0.41 dobrushin8 0.58
+      random 89 removed, 10 draws: ratio 0.57 to 1.23; stays/t1/4 0.37 to 0.73; dobrushin8 0.29 to 0.56
+  minus EL and ExR (31): n= 643 lost 0.288 stays   4.08 relax  23.62 ratio  0.17 stays/t1/4 0.1 dobrushin8 0.95
+      random 31 removed, 10 draws: ratio 1.21 to 1.94; stays/t1/4 0.80 to 1.22; dobrushin8 0.30 to 0.48
+  minus visual input (TuBu, MeTu2, AOTU046, TuTuB) (256): n= 418 lost 0.077 stays  14.22 relax   5.87 ratio  2.42 stays/t1/4 1.58 dobrushin8 0.36
+      random 256 removed, 10 draws: ratio 0.20 to 0.46; stays/t1/4 0.17 to 0.31; dobrushin8 0.33 to 0.67
+  minus other (LPsP, GLNO) (6): n= 668 lost 0.081 stays  13.41 relax   5.97 ratio  2.25 stays/t1/4 1.49 dobrushin8 0.39
+      random 6 removed, 10 draws: ratio 1.86 to 2.53; stays/t1/4 1.25 to 1.63; dobrushin8 0.35 to 0.42
+done in 284 s
